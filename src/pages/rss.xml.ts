@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { getPostUrl } from '../utils/format';
 
 export async function GET(context: { site: URL | undefined }) {
-  const posts = await getCollection('posts');
+  const posts = await getCollection('posts', ({ data }) => !data.draft);
   posts.sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
   return rss({
