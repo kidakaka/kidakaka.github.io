@@ -9,7 +9,6 @@ categories:
   - "technology"
   - "work"
 excerpt: "In an AI-first world, polished answers are abundant, but judgment remains scarce. Authenticity means preserving human intent, agency, and accountability."
-draft: true
 ---
 
 I wrote this post with AI.
